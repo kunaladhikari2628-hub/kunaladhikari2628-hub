@@ -44,3 +44,17 @@ I'm passionate about exploring Artificial Intelligence, Machine Learning, Python
 ---
 
 ⭐ *Always learning, building, and improving!*
+
+---
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kunaladhikari2628-hub&show_icons=true&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kunaladhikari2628-hub&layout=compact&theme=tokyonight)
+
+### 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=kunaladhikari2628-hub&theme=tokyonight)
